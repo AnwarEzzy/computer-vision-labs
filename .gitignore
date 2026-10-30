@@ -7,3 +7,22 @@ venv/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Variables locales et secrets
+.env
+.env.*
+!.env.example
+
+# Tests, couverture et outils Python
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Construction et fichiers temporaires
+build/
+dist/
+*.egg-info/
+*.tmp
+*.log
