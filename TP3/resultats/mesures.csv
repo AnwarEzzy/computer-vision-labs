@@ -1,0 +1,21 @@
+﻿Mesure;Valeur
+RMS original;49.4194
+RMS égalisation;73.5715
+RMS CLAHE;58.8870
+Local original;17.3023
+Local égalisation;25.7747
+Local CLAHE;27.2549
+Méthode au meilleur contraste local;CLAHE
+Seuil Otsu;122
+Pixels blancs Rectangulaire - Érosion;94410
+Pixels blancs Rectangulaire - Dilatation;187442
+Pixels blancs Rectangulaire - Ouverture;122028
+Pixels blancs Rectangulaire - Fermeture;154550
+Pixels blancs Elliptique - Érosion;97684
+Pixels blancs Elliptique - Dilatation;183600
+Pixels blancs Elliptique - Ouverture;123708
+Pixels blancs Elliptique - Fermeture;152599
+Pixels blancs Croix - Érosion;105090
+Pixels blancs Croix - Dilatation;174701
+Pixels blancs Croix - Ouverture;128592
+Pixels blancs Croix - Fermeture;147418
