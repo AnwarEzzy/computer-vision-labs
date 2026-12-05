@@ -16,6 +16,7 @@ Ce dépôt regroupe les travaux pratiques du module **Vision Artificielle** réa
 | [TP2](TP2/) | Filtrage d’images | Convolution, bruit, filtres moyenneur, gaussien et médian, PSNR | Terminé |
 | [TP3](TP3/) | Analyse d’image — opérations et primitives | Transformations, contraste, seuillage, morphologie, opérations arithmétiques | Terminé |
 | [TP4](TP4/) | Extraction des primitives | Contours, K-means, seuillage d’Otsu, masquage RGB | Terminé |
+| [TP5](TP5/) | Extraction des caractéristiques et classification | LBP, GLCM, Sobel, Harris, SVM | Terminé |
 
 ## Organisation
 
